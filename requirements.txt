@@ -1,0 +1,6 @@
+veragrid==7.0.1
+numpy
+pandas
+matplotlib
+openpyxl
+ipykernel
